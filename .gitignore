@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Output files
+companies.json
+linkedin_jobs.json
+discovered_companies.json
+discovered_jobs.json
+*.log
+
+# Configuration (contains API keys)
+config.json
+# Keep the example template
+!config.json.example
+
+# LinkedIn scraper
+linkedin_cookies.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
